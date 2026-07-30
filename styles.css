@@ -50,7 +50,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.2; margin: .5rem 0 1rem
 .game-stat span { color: var(--muted); font-size: .75rem; }
 .game-stat strong { color: var(--blue-200); font-size: 1.25rem; }
 .game-status { color: var(--blue-200) !important; min-height: 1.6em; text-align: center; }
-#game-board { background: #091a31; border: 1px solid var(--line); border-radius: .75rem; display: block; height: auto; image-rendering: pixelated; margin: 1rem auto; max-width: 100%; width: 400px; }
+#game-board { background: linear-gradient(155deg, #0b2848, #061326); border: 1px solid var(--line); border-radius: .75rem; display: block; height: auto; image-rendering: pixelated; margin: 1rem auto; max-width: 100%; width: 400px; }
 .game-actions { display: flex; flex-wrap: wrap; gap: .65rem; justify-content: center; }
 .button-secondary { background: transparent; border: 1px solid var(--line); color: var(--blue-200); cursor: pointer; }
 button { font: inherit; }
@@ -58,6 +58,12 @@ button:disabled { cursor: not-allowed; opacity: .45; }
 .mobile-controls { display: grid; gap: .4rem; grid-template-columns: repeat(3, 3rem); justify-content: center; margin: 1rem auto .25rem; }
 .mobile-controls button { background: rgba(103, 199, 255, .12); border: 1px solid var(--line); border-radius: .55rem; color: var(--blue-200); cursor: pointer; font-size: 1.25rem; min-height: 3rem; touch-action: manipulation; }
 .mobile-controls span { min-height: 3rem; }
+.airplane-shell { background: rgba(7, 18, 38, .72); border: 1px solid var(--line); border-radius: 1.25rem; margin-top: 1.5rem; max-width: 560px; padding: 1rem; }
+#airplane-board { background: linear-gradient(#071a35, #102b4d); border: 1px solid var(--line); border-radius: .75rem; display: block; height: auto; margin: 1rem auto; max-width: 100%; width: 480px; }
+.air-controls { display: grid; gap: .45rem; grid-template-columns: repeat(5, 3rem); justify-content: center; margin: 1rem auto .25rem; }
+.air-controls button { background: rgba(103, 199, 255, .12); border: 1px solid var(--line); border-radius: .55rem; color: var(--blue-200); cursor: pointer; min-height: 3rem; touch-action: manipulation; }
+.air-controls button:last-child { color: #ffcf70; font-size: .7rem; font-weight: 800; }
+.game-help { color: var(--muted); font-size: .8rem; text-align: center; }
 footer { color: var(--muted); font-size: .85rem; margin: 0 auto; max-width: 1120px; padding: 2rem; }
 
 @media (max-width: 700px) {
@@ -67,6 +73,8 @@ footer { color: var(--muted); font-size: .85rem; margin: 0 auto; max-width: 1120
   .hero { min-height: 64vh; padding: 5rem 0 3rem; }
   .content-section { padding: 3.5rem 0; }
   .game-shell { padding: .75rem; }
+  .airplane-shell { padding: .75rem; }
+  .air-controls { grid-template-columns: repeat(5, minmax(2.5rem, 3rem)); }
 }
 
 @media (prefers-reduced-motion: reduce) {

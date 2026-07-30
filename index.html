@@ -69,6 +69,33 @@
           </div>
         </div>
       </section>
+
+      <section id="airplane-game" class="content-section airplane-section" aria-labelledby="airplane-title">
+        <p class="eyebrow">AIR RAID</p>
+        <h2 id="airplane-title">비행기 게임</h2>
+        <p>적의 공격을 피하고 스페이스로 적을 격추하세요. 총 10점을 달성하면 보스가 등장합니다.</p>
+        <div class="airplane-shell">
+          <div class="game-toolbar" aria-label="비행기 게임 정보">
+            <div class="game-stat"><span>점수</span><strong id="air-score">0 / 10</strong></div>
+            <div class="game-stat"><span>체력</span><strong id="air-health">♥ ♥ ♥ ♥</strong></div>
+            <div class="game-stat"><span>상태</span><strong id="air-boss-state">대기</strong></div>
+          </div>
+          <p id="air-status" class="game-status" role="status" aria-live="polite">시작 버튼을 눌러 출격하세요.</p>
+          <canvas id="airplane-board" width="480" height="520" tabindex="0" aria-label="비행기 게임 보드"></canvas>
+          <div class="game-actions">
+            <button id="air-start" class="button" type="button">출격</button>
+            <button id="air-restart" class="button button-secondary" type="button">재시작</button>
+          </div>
+          <div class="air-controls" aria-label="비행기 모바일 조작">
+            <button type="button" data-air-direction="up" aria-label="위로 이동">↑</button>
+            <button type="button" data-air-direction="left" aria-label="왼쪽으로 이동">←</button>
+            <button type="button" data-air-direction="down" aria-label="아래로 이동">↓</button>
+            <button type="button" data-air-direction="right" aria-label="오른쪽으로 이동">→</button>
+            <button type="button" data-air-fire aria-label="발사">FIRE</button>
+          </div>
+          <p class="game-help">방향키·WASD로 이동 · Space로 발사 · 모바일 버튼 지원</p>
+        </div>
+      </section>
     </main>
 
     <footer>© DH · System Software Research</footer>
