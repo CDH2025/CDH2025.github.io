@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+  --navy-950: #071226;
+  --navy-900: #0b1b37;
+  --blue-400: #67c7ff;
+  --blue-200: #c7ecff;
+  --text: #e9f5ff;
+  --muted: #9bb4ca;
+  --line: rgba(103, 199, 255, 0.2);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background: radial-gradient(circle at 80% 10%, #123c69 0, var(--navy-950) 42%);
+  color: var(--text);
+  font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
+  line-height: 1.6;
+}
+a { color: inherit; }
+.site-header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 1.25rem 2rem;
+}
+.brand { font-size: 1.5rem; font-weight: 800; text-decoration: none; }
+.brand span, h1 span { color: var(--blue-400); }
+nav { display: flex; gap: 1.25rem; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover, nav a:focus-visible { color: var(--blue-200); }
+:focus-visible { outline: 2px solid var(--blue-400); outline-offset: 4px; }
+main { margin: 0 auto; max-width: 1120px; padding: 4rem 2rem; }
+.hero { min-height: 58vh; padding: 7rem 0 5rem; }
+.eyebrow { color: var(--blue-400); font-size: .75rem; letter-spacing: .18em; }
+h1 { font-size: clamp(2.4rem, 7vw, 5.5rem); line-height: 1.1; margin: 1rem 0; max-width: 850px; }
+h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.2; margin: .5rem 0 1rem; }
+.lead { color: var(--blue-200); font-size: clamp(1.15rem, 2vw, 1.5rem); }
+.button { background: var(--blue-400); border-radius: 999px; color: var(--navy-950); display: inline-block; font-weight: 700; margin-top: 1.5rem; padding: .75rem 1.2rem; text-decoration: none; }
+.content-section { border-top: 1px solid var(--line); max-width: 760px; padding: 5rem 0; }
+.content-section p:not(.eyebrow) { color: var(--muted); }
+.game-placeholder { border: 1px dashed var(--line); border-radius: 1rem; color: var(--muted); margin-top: 1.5rem; padding: 3rem 1rem; text-align: center; }
+footer { color: var(--muted); font-size: .85rem; margin: 0 auto; max-width: 1120px; padding: 2rem; }
+
+@media (max-width: 700px) {
+  .site-header { align-items: flex-start; flex-direction: column; gap: .75rem; padding: 1rem 1.25rem; }
+  nav { gap: .9rem; }
+  main { padding: 2rem 1.25rem; }
+  .hero { min-height: 64vh; padding: 5rem 0 3rem; }
+  .content-section { padding: 3.5rem 0; }
+}
