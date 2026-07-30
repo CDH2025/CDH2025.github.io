@@ -14,6 +14,8 @@
       <nav aria-label="주 메뉴">
         <a href="#home">Home</a>
         <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
         <a href="#games">Games</a>
       </nav>
     </header>
@@ -32,11 +34,40 @@
         <p>시스템 소프트웨어에 대한 관심과 작은 실험을 기록하는 개인 공간입니다.</p>
       </section>
 
+      <section id="research" class="content-section" aria-labelledby="research-title">
+        <p class="eyebrow">RESEARCH</p>
+        <h2 id="research-title">시스템 SW를 연구하고 있습니다</h2>
+        <p>운영체제와 시스템 소프트웨어의 동작을 탐구하며 배운 내용을 차분히 쌓아가고 있습니다.</p>
+      </section>
+
+      <section id="contact" class="content-section" aria-labelledby="contact-title">
+        <p class="eyebrow">CONTACT</p>
+        <h2 id="contact-title">연락처 안내</h2>
+        <p>개인 연락처는 공개하지 않습니다.</p>
+      </section>
+
       <section id="games" class="content-section game-section" aria-labelledby="games-title">
         <p class="eyebrow">GAMES</p>
         <h2 id="games-title">지렁이 게임</h2>
-        <p>게임 공간을 준비하고 있습니다. 키보드와 모바일 스와이프 조작을 지원할 예정입니다.</p>
-        <div class="game-placeholder" role="status" aria-live="polite">게임 준비 중</div>
+        <p>음식을 먹으며 성장하세요. 방향키·WASD·스와이프·모바일 버튼으로 조작할 수 있습니다.</p>
+        <div class="game-shell">
+          <div class="game-toolbar" aria-label="게임 정보">
+            <div class="game-stat"><span>점수</span><strong id="score">0</strong></div>
+            <div class="game-stat"><span>최고 점수</span><strong id="high-score">0</strong></div>
+            <div class="game-stat"><span>체력</span><strong id="health">100</strong></div>
+          </div>
+          <p id="game-status" class="game-status" role="status" aria-live="polite">시작 버튼을 눌러 게임을 시작하세요.</p>
+          <canvas id="game-board" width="400" height="400" tabindex="0" aria-label="지렁이 게임 보드"></canvas>
+          <div class="game-actions">
+            <button id="start-game" class="button" type="button">시작</button>
+            <button id="pause-game" class="button button-secondary" type="button" disabled>일시정지</button>
+            <button id="restart-game" class="button button-secondary" type="button">재시작</button>
+          </div>
+          <div class="mobile-controls" aria-label="모바일 방향 조작">
+            <span></span><button type="button" data-direction="up" aria-label="위로 이동">↑</button><span></span>
+            <button type="button" data-direction="left" aria-label="왼쪽으로 이동">←</button><button type="button" data-direction="down" aria-label="아래로 이동">↓</button><button type="button" data-direction="right" aria-label="오른쪽으로 이동">→</button>
+          </div>
+        </div>
       </section>
     </main>
 
